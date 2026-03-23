@@ -126,7 +126,7 @@ int main()
     {
         if(snake.CheckColision()) {
             BeginDrawing();
-            DrawCircle(400, 400, 50, GREEN);
+            DrawText("Game Over", 200, 400, 80, RED);
             EndDrawing();
             continue;
         }
