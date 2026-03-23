@@ -57,8 +57,8 @@ class Snake {
         int posY = pos[0].second;
         int n = pos.size();
 
-        if( posX >= 800 || posX <= 0) return true;
-        if(posY >= 800 || posY <= 0) return true;
+        if( posX >= 800 || posX < 0) return true;
+        if(posY >= 800 || posY < 0) return true;
 
         for(int i = 1; i < n; i++) {
             if(posX == pos[i].first && posY == pos[i].second) return true;
